@@ -27,20 +27,6 @@ I am an **open source maintainer** and a continuous learner, always exploring th
 
 ---
 
-### 🧩 Featured open source
-
-Integrations that bring proprietary devices into open, local-first systems, used by the Home Assistant community.
-
-| Project | What it does |
-| :--- | :--- |
-| [**silence-private-server**](https://github.com/lorenzo-deluca/silence-private-server) | Self-hosted backend for the Astra telematics module of Silence and SEAT MÓ scooters, built by analyzing the module's frames: protocol decoding, MQTT publishing, remote commands |
-| [**espkyogate**](https://github.com/lorenzo-deluca/espkyogate) | ESPHome component for Bentel KYO alarm panels, ESP32 over RS-232, built by analyzing the panel's serial protocol |
-| [**homeassistant-silence**](https://github.com/lorenzo-deluca/homeassistant-silence) | Home Assistant integration for Silence scooters through the vendor cloud API |
-| [**homeassistant-traccar**](https://github.com/lorenzo-deluca/homeassistant-traccar) | Sends Home Assistant device-tracker positions to a self-hosted Traccar server |
-| [**homeassistant-70mai**](https://github.com/lorenzo-deluca/homeassistant-70mai) | Home Assistant integration for 70mai dashcams |
-
----
-
 ### 🛠️ Tech stack
 
 | **Domain** | **Technologies** |
@@ -77,3 +63,17 @@ Integrations that bring proprietary devices into open, local-first systems, used
 Open to conversations on IoT architecture, embedded security and EU Cyber Resilience Act readiness.
 
 [![Sponsor](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/lorenzo-deluca) [![Buy me a coffee](https://img.shields.io/badge/support-buymeacoffee-222222.svg?style=flat-square)](https://www.buymeacoffee.com/lorenzodeluca)
+
+---
+
+### 🧩 Featured open source
+
+Integrations that bring proprietary devices into open, local-first systems, used by the Home Assistant community.
+
+| Project | What it does |
+| :--- | :--- |
+| [**silence-private-server**](https://github.com/lorenzo-deluca/silence-private-server) | Self-hosted backend for the Astra telematics module of Silence and SEAT MÓ scooters, built by analyzing the module's frames: protocol decoding, MQTT publishing, remote commands |
+| [**espkyogate**](https://github.com/lorenzo-deluca/espkyogate) | ESPHome component for Bentel KYO alarm panels, ESP32 over RS-232, built by analyzing the panel's serial protocol |
+| [**homeassistant-silence**](https://github.com/lorenzo-deluca/homeassistant-silence) | Home Assistant integration for Silence scooters through the vendor cloud API |
+| [**homeassistant-traccar**](https://github.com/lorenzo-deluca/homeassistant-traccar) | Sends Home Assistant device-tracker positions to a self-hosted Traccar server |
+| [**homeassistant-70mai**](https://github.com/lorenzo-deluca/homeassistant-70mai) | Home Assistant integration for 70mai dashcams |
